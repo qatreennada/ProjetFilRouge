@@ -50,6 +50,7 @@ while True:
 
 taches.append("Test affichage")
 lister_taches()
+print("Nouvelle fonctionnalité test")
 
 
 
