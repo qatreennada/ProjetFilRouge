@@ -52,6 +52,7 @@ taches.append("Test affichage")
 lister_taches()
 print("Nouvelle fonctionnalité test")
 print("Conflit sur master")
+print("Changement depuis master")
 
 
 
